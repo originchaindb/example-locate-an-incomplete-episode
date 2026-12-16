@@ -1,0 +1,24 @@
+[
+  [
+    {
+      "id": "E1",
+      "audio": "Ready",
+      "transcript": "Ready"
+    },
+    {
+      "id": "E2",
+      "audio": "Ready",
+      "transcript": null
+    },
+    {
+      "id": "E3",
+      "audio": null,
+      "transcript": "Draft"
+    }
+  ],
+  [
+    {
+      "id": "E2"
+    }
+  ]
+]
