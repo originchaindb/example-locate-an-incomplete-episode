@@ -1,6 +1,6 @@
 # Locate an incomplete episode
 
-**Podcast production** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3104) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#locate-an-incomplete-episode)
+**Podcast production** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3104)
 
 **Which recording still needs captions?** An editor wants a writing queue for finished recordings. Starting on an episode without audio would waste a writer's afternoon.
 
